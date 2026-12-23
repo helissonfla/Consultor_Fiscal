@@ -1,0 +1,41 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Python e ferramentas de teste
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editores
+.vscode/
+.idea/
+
+# Temporários e logs
+*.tmp
+*.temp
+*.bak
+*~
+*.log
+logs/
+
+# Configuração local e credenciais
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+secrets*.yaml
+secrets*.yml
